@@ -1,0 +1,9 @@
+Lake,Seed,Aim,Guest,Delay_ms,Variance_ms,Loss_percent,Throws,Worst_preview_error_cm,Final_HP,Final_shields,Single_open,Rare_weapon_class,Supply,Pickups
+Snowmelt,12,fixed,Rendered,85,15,2,5,0.024,75,75,Yes,Assault rifle,Ammo,2
+Goldwind Downs,13,fixed,Headless,0,0,0,5,0.024,75,75,Yes,Sniper,Ammo,2
+Moonlit Marsh,14,fixed,Headless,55,15,2,5,0.024,75,75,Yes,SMG,Ammo,2
+Blossom Wood,15,fixed,Headless,120,15,2,5,0.024,75,75,Yes,Shotgun,Nectar,2
+Snowmelt,12,varied,Rendered,85,15,2,5,0.0498,75,75,Yes,Assault rifle,Ammo,2
+Goldwind Downs,13,varied,Headless,0,0,0,5,0.0498,75,75,Yes,Sniper,Ammo,2
+Moonlit Marsh,14,varied,Headless,55,15,2,5,0.0498,75,75,Yes,SMG,Ammo,2
+Blossom Wood,15,varied,Headless,120,15,2,5,0.0498,75,75,Yes,Shotgun,Nectar,2
