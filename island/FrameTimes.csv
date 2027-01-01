@@ -1,0 +1,9 @@
+view,region,world_x,world_y,main_median_ms,main_p90_ms,island_median_ms,island_p90_ms,change_ms
+Leaf7,Blossom Wood,-107064.0,-56316.0,8.21,9.24,8.32,8.58,0.11
+Fae3,Moonlit Marsh,-100962.0,117626.0,8.44,8.77,8.49,8.68,0.05
+Pine4,Snowcap Ridge,-122149.0,47227.0,8.4,8.9,8.25,8.68,-0.15
+Snowfall,Snowcap Ridge,-56000.0,51900.0,8.3,8.74,8.77,9.15,0.47
+Bamboo,Blossom Wood,-97230.0,-41331.0,8.43,8.7,8.56,8.8,0.13
+Reeds,Moonlit Marsh,-39240.0,121871.0,8.38,8.76,8.35,8.86,-0.03
+Grass,Goldwind Downs,113391.0,16377.0,8.36,8.68,8.51,8.93,0.15
+Tea,Tea Terraces,-20010.0,1500.0,8.55,8.88,8.46,9.06,-0.09
